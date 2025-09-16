@@ -1,0 +1,49 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+    
+.to{
+    display: flex;
+}
+.spiner{
+    background-color: red;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 25px solid white;
+    border-top:20px solid indigo ;
+    animation: ani 2.5s linear infinite;
+}
+@keyframes ani{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+
+
+.carousel-item img {
+    height: 600px;
+    object-fit: cover; /* Isse image scale hokar fit ho jayegi, stretched nahi dikhegi */
+}
+
+/* For screens up to 992px (large tablets/desktops) */
+@media (max-width: 992px) {
+    .carousel-item img {
+        height: 450px;
+    }
+}
+
+/* For screens up to 768px (tablets) */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 350px;
+    }
+}
+
+/* For screens up to 576px (mobile devices) */
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
